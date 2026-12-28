@@ -1,0 +1,14 @@
+.venv/
+run/
+run*/
+output/
+outputs/
+data/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.log
+__pycache__/
+*.pyc
+.DS_Store
