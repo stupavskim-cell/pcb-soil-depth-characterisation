@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PCB Soil Depth Characterisation: Reproducible Analysis and Modelling"
+type: software
+authors:
+  - family-names: "Marković"
+    given-names: "Nada"
+  - family-names: "Šunjević"
+    given-names: "Miljan"
+  - family-names: "Čavić"
+    given-names: "Aleksandra"
+  - family-names: "Dmitrašinović"
+    given-names: "Sonja"
+  - family-names: "Brborić"
+    given-names: "Maja"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/stupavskim-cell/pcb-soil-depth-characterisation"
